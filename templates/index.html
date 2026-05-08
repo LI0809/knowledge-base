@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Knowledge Base</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/simplemde/latest/simplemde.min.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div id="app">
+  <aside id="sidebar">
+    <div class="sidebar-header">
+      <h1>Knowledge Base</h1>
+      <button id="btn-new-note" class="btn-primary">+ New Note</button>
+    </div>
+    <div class="search-box">
+      <input type="text" id="search-input" placeholder="Search...">
+    </div>
+    <div class="tags-section">
+      <h3>Tags</h3>
+      <ul id="tag-list"></ul>
+      <div class="add-tag-row">
+        <input type="text" id="new-tag-input" placeholder="Add tag...">
+      </div>
+    </div>
+  </aside>
+
+  <section id="note-list-panel">
+    <div class="panel-header">
+      <h2 id="list-title">All Notes</h2>
+      <span id="note-count"></span>
+    </div>
+    <ul id="note-list"></ul>
+  </section>
+
+  <section id="editor-panel">
+    <div id="editor-placeholder">Select a note or create a new one</div>
+    <div id="editor-container" style="display:none">
+      <div class="editor-header">
+        <input type="text" id="note-title" placeholder="Note title..." autocomplete="off">
+        <div class="editor-tags">
+          <span id="note-tags-display"></span>
+          <input type="text" id="note-tags-input" placeholder="Tags (comma separated)...">
+        </div>
+        <div class="editor-actions">
+          <button id="btn-save" class="btn-primary">Save</button>
+          <button id="btn-delete" class="btn-danger">Delete</button>
+          <span id="save-status"></span>
+        </div>
+      </div>
+      <textarea id="note-content"></textarea>
+    </div>
+  </section>
+</div>
+
+<script src="https://cdn.jsdelivr.net/simplemde/latest/simplemde.min.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
